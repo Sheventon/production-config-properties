@@ -1,10 +1,10 @@
 demo:
   status-policy:
-    revision: 4
+    revision: 5
     connect-timeout: 500ms
-    read-timeout: 1s
-    max-attempts: 1
+    read-timeout: 4s
+    max-attempts: 2
     retry-backoff: 100ms
 logging:
   level:
-    com.example.configdemo.status: DEBUG
+    com.example.configdemo.status: INFO
