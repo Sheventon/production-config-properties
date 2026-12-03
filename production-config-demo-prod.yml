@@ -1,9 +1,9 @@
 demo:
   status-policy:
-    revision: 50
+    revision: 51
     connect-timeout: 500ms
-    read-timeout: 1s
-    max-attempts: 1
+    read-timeout: 4s
+    max-attempts: 2
     retry-backoff: 100ms
 logging:
   level:
