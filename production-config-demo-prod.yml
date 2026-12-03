@@ -1,6 +1,6 @@
 demo:
   status-policy:
-    revision: 41
+    revision: 42
     connect-timeout: 500ms
     read-timeout: 4s
     max-attempts: 2
